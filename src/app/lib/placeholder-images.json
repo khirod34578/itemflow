@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "inventory-hero",
+      "description": "Minimalist inventory management visualization",
+      "imageUrl": "https://picsum.photos/seed/inventory/1200/600",
+      "imageHint": "clean inventory"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 14% 98%;
+    --foreground: 225 4% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 225 4% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 4% 20%;
+    --primary: 225 4% 20%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 180 100% 35%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 225 4% 92%;
+    --muted-foreground: 225 4% 45%;
+    --accent: 180 100% 35%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 225 4% 88%;
+    --input: 225 4% 88%;
+    --ring: 180 100% 35%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 225 4% 10%;
+    --foreground: 240 14% 98%;
+    --card: 225 4% 12%;
+    --card-foreground: 240 14% 98%;
+    --popover: 225 4% 12%;
+    --popover-foreground: 240 14% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 225 4% 20%;
+    --secondary: 180 100% 35%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 225 4% 20%;
+    --muted-foreground: 225 4% 70%;
+    --accent: 180 100% 35%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 225 4% 20%;
+    --input: 225 4% 20%;
+    --ring: 180 100% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline tracking-tight;
+  }
+}
+
+.item-card-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.item-card-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}
